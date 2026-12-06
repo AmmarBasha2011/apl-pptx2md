@@ -1,0 +1,20 @@
+{
+  "name": "pptx2md",
+  "package": "pptx2md",
+  "version": "1.0.0",
+  "title": "مكتبة pptx2md — مكتبة pptx2md للغة APL للغة APL",
+  "description": "مكتبة pptx2md للغة APL. كلمات عربية للغة APL تلف حزمة pptx2md.",
+  "entry": "pptx2md_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pptx2md"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pptx2md"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pptx2md"
+}
